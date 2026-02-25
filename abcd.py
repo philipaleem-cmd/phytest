@@ -1,0 +1,19 @@
+def a():
+    print('a() starts')
+    b()
+    d()
+    print('a() return')
+
+def b():
+    print('b() starts')
+    c()
+    print('b() return')
+
+def c():
+    print('c() starts')
+    print('c() returns')
+
+def d():
+    print('d() starts')
+
+a()
